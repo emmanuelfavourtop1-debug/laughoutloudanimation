@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+}
+h1{
+    color: aqua;
+    text-align: center;
+}
+h2{
+    color: white;
+}
+p{
+    color:white;
+}
+footer{
+     color: white;
+     text-align: center;
+}
